@@ -1,0 +1,44 @@
+# Full dependency lock: every installed package at an exact version.
+# Generated with: pip freeze, Python 3.12.3, Linux x86_64.
+# Regenerate after changing requirements.txt; install with: pip install -r requirements.lock
+certifi==2026.11.20
+cfgv==3.5.0
+charset-normalizer==3.5.3
+contourpy==1.4.0
+cycler==0.12.1
+distlib==0.4.4
+duckdb==2.0.1
+filelock==4.3.3
+fonttools==4.69.1
+formulaic==1.2.2
+identify==2.6.20
+idna==3.21
+iniconfig==2.3.1
+interface_meta==2.0.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+narwhals==2.30.0
+nodeenv==1.12.0
+numpy==2.5.4
+packaging==26.4
+pandas==3.0.6
+patsy==1.0.3
+pillow==13.0.0
+platformdirs==4.14.9
+pluggy==1.7.0
+pre_commit==4.7.0
+pyarrow==26.0.1
+Pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.2.0
+python-dateutil==4.0.0
+python-discovery==1.9.10
+PyYAML==6.0.4
+requests==2.34.2
+scipy==1.18.1
+statsmodels==0.15.0
+typing_extensions==4.16.0
+tzdata==2026.6
+urllib3==2.8.0
+virtualenv==21.16.0
+wrapt==2.5.2
