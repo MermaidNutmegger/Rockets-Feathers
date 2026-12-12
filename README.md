@@ -15,6 +15,10 @@ pre-commit install
 pytest
 ```
 
+## Station data
+
+See the [private collection guide](docs/COLLECTION.md) for setup, monitoring and recovery. The [source log](docs/SOURCES.md) records the exact files used.
+
 ## Licence
 
 Code is released under the MIT licence (see `LICENSE`). Data are not covered by that licence: each source keeps its own terms, recorded in `docs/SOURCES.md`.
