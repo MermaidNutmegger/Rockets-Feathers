@@ -1,6 +1,6 @@
 # Decisions
 
-Methodological choices, the reasons for them and the alternatives rejected.
+I use this log to explain what I chose, why I chose it and which alternatives I considered. I record later changes separately so readers can see what I decided before seeing the results.
 
 ## Pre-registration
 
