@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data: not committed until each source's terms have been checked (docs/SOURCES.md)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.duckdb
+*.duckdb.wal
+
+# Secrets: credentials live in .env (see .env.example) or secrets/
+.env
+.env.*
+!.env.example
+secrets/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+.venv-cache/
